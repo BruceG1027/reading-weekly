@@ -1,8 +1,10 @@
 name: 读书周报
 
 on:
+  # cron 按 UTC 计算：01:23 UTC = 北京时间周一 09:23
+  # 刻意避开整点：整点是 Actions 调度高峰，定时任务可能被延迟或直接丢弃
   schedule:
-    - cron: "0 1 * * 1"
+    - cron: "23 1 * * 1"
   workflow_dispatch:
 
 permissions:
