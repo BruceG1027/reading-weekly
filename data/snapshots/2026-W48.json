@@ -1,0 +1,363 @@
+{
+  "week": "2026-W48",
+  "generated_at": "2026-11-23T17:14:23.937065+08:00",
+  "hot": [
+    {
+      "title": "落在我身上的雨",
+      "author": "陆庆屹",
+      "score": "9.1",
+      "year": "2026-8",
+      "press": "新星出版社",
+      "url": "https://book.douban.com/subject/38461487/",
+      "type": "book",
+      "source": "月度热门图书榜"
+    },
+    {
+      "title": "索拉里斯星",
+      "author": "[波] 斯坦尼斯瓦夫·莱姆",
+      "score": "8.5",
+      "year": "2021-8",
+      "press": "译林出版社",
+      "url": "https://m.douban.com/book/subject/35049755/",
+      "type": "book",
+      "source": "热门图书 · 虚构"
+    },
+    {
+      "title": "也许你该找个人聊聊",
+      "author": "[美]洛莉·戈特利布",
+      "score": "9.0",
+      "year": "2021-7-28",
+      "press": "上海文化出版社",
+      "url": "https://m.douban.com/book/subject/35481512/",
+      "type": "book",
+      "source": "热门图书 · 非虚构"
+    },
+    {
+      "title": "我在电诈园区当卧底",
+      "author": "没药花园",
+      "score": "91.4%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/dc032330813abc48dg0134a9",
+      "type": "book",
+      "source": "微信读书 · 飙升榜",
+      "votes": 176,
+      "category": "文学-纪实文学"
+    },
+    {
+      "title": "战国纵横：鬼谷子的局（2026年全集典藏版）",
+      "author": "寒川子",
+      "score": "90.0%",
+      "year": "2024",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/21132100813ab8c02g018dbc",
+      "type": "book",
+      "source": "微信读书 · 神作榜",
+      "votes": 1624,
+      "category": "历史-历史小说"
+    },
+    {
+      "title": "三体全集（全三册）",
+      "author": "刘慈欣",
+      "score": "93.0%",
+      "year": "2022",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/ce032b305a9bc1ce0b0dd2a",
+      "type": "book",
+      "source": "微信读书 · 总榜",
+      "votes": 296086,
+      "category": "精品小说-科幻小说"
+    },
+    {
+      "title": "无论如何，潜水",
+      "author": "河美娜",
+      "score": "7.8",
+      "year": "2026-7",
+      "press": "广西师范大学出版社",
+      "url": "https://book.douban.com/subject/38531717/",
+      "type": "book",
+      "source": "月度热门图书榜"
+    },
+    {
+      "title": "三只忧伤的老虎",
+      "author": "[古巴] 吉列尔莫·卡夫雷拉·因凡特",
+      "score": "7.9",
+      "year": "2021-7",
+      "press": "四川人民出版社",
+      "url": "https://m.douban.com/book/subject/27625543/",
+      "type": "book",
+      "source": "热门图书 · 虚构"
+    },
+    {
+      "title": "置身事内",
+      "author": "兰小欢",
+      "score": "9.1",
+      "year": "2021-8",
+      "press": "上海人民出版社",
+      "url": "https://m.douban.com/book/subject/35546622/",
+      "type": "book",
+      "source": "热门图书 · 非虚构"
+    },
+    {
+      "title": "致流浪的母亲：新疆实在太好了",
+      "author": "李娟",
+      "score": "92.4%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/249328c0813abc48cg014adb",
+      "type": "book",
+      "source": "微信读书 · 飙升榜",
+      "votes": 140,
+      "category": "文学-散文杂著"
+    },
+    {
+      "title": "香园",
+      "author": "谢赫•奈夫瓦齐",
+      "score": "90.1%",
+      "year": "2007",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/ce3321d0813ab694dg0110f0",
+      "type": "book",
+      "source": "微信读书 · 神作榜",
+      "votes": 1169,
+      "category": "生活百科-情感"
+    },
+    {
+      "title": "长安的荔枝（同名影视原著）",
+      "author": "马伯庸",
+      "score": "93.0%",
+      "year": "2022",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/cc932860813ab67c2g014597",
+      "type": "book",
+      "source": "微信读书 · 总榜",
+      "votes": 261574,
+      "category": "历史-历史小说"
+    },
+    {
+      "title": "恐惧",
+      "author": "[奥地利] 斯蒂芬·茨威格",
+      "score": "8.7",
+      "year": "2026-8",
+      "press": "江苏凤凰文艺出版社",
+      "url": "https://book.douban.com/subject/38510363/",
+      "type": "book",
+      "source": "月度热门图书榜"
+    },
+    {
+      "title": "鄙视",
+      "author": "[意] 阿尔贝托·莫拉维亚",
+      "score": "8.0",
+      "year": "2021-7",
+      "press": "江苏凤凰文艺出版社",
+      "url": "https://m.douban.com/book/subject/35482123/",
+      "type": "book",
+      "source": "热门图书 · 虚构"
+    },
+    {
+      "title": "秦制两千年",
+      "author": "谌旭彬",
+      "score": "8.1",
+      "year": "2021-7",
+      "press": "浙江人民出版社",
+      "url": "https://m.douban.com/book/subject/35356472/",
+      "type": "book",
+      "source": "热门图书 · 非虚构"
+    },
+    {
+      "title": "克拉多克太太",
+      "author": "[英]毛姆",
+      "score": "95.7%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/99e32c50813abbbb0g01147f",
+      "type": "book",
+      "source": "微信读书 · 飙升榜",
+      "votes": 1149,
+      "category": "文学-外国文学"
+    }
+  ],
+  "new": [
+    {
+      "title": "普通炎症",
+      "author": "脱脱不花",
+      "score": "8.8",
+      "year": "2026",
+      "press": "上海文艺出版社",
+      "url": "https://book.douban.com/subject/38543160/",
+      "type": "book",
+      "source": "新书速递"
+    },
+    {
+      "title": "真探格尼系列1：读⼼谜咒",
+      "author": "[美] 约翰·弗登",
+      "score": "8.3",
+      "year": "2026",
+      "press": "北京联合出版公司",
+      "url": "https://book.douban.com/subject/37648915/",
+      "type": "book",
+      "source": "新书速递 · 小说"
+    },
+    {
+      "title": "窄门（足本无删减，名家经典译本）",
+      "author": "[法]安德烈·纪德",
+      "score": "79.0%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/64532b80813abc411g013acf",
+      "type": "book",
+      "source": "微信读书 · 新书榜",
+      "votes": 409,
+      "category": "文学-外国文学"
+    },
+    {
+      "title": "请勿打扰",
+      "author": "[美] 麦克·哈古德",
+      "score": "",
+      "year": "2026",
+      "press": "东方出版中心",
+      "url": "https://book.douban.com/subject/38615559/",
+      "type": "book",
+      "source": "新书速递"
+    },
+    {
+      "title": "情有可原",
+      "author": "[美] 乔伊斯·卡罗尔·欧茨",
+      "score": "8.7",
+      "year": "2026",
+      "press": "北京联合出版公司",
+      "url": "https://book.douban.com/subject/37938905/",
+      "type": "book",
+      "source": "新书速递 · 小说"
+    },
+    {
+      "title": "毛选的顶级思维：普通人学得会的36堂认知进阶课",
+      "author": "韦海生",
+      "score": "80.6%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/87f32d90813abc430g011eb8",
+      "type": "book",
+      "source": "微信读书 · 新书榜",
+      "votes": 169,
+      "category": "个人成长-励志成长"
+    },
+    {
+      "title": "诡计总导演",
+      "author": "[日] 片冈翔",
+      "score": "7.4",
+      "year": "2026",
+      "press": "新星出版社",
+      "url": "https://book.douban.com/subject/38490281/",
+      "type": "book",
+      "source": "新书速递 · 小说"
+    },
+    {
+      "title": "财经年刊《2027预测与战略》",
+      "author": "财经",
+      "score": "72.6%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/9c832710813abc44cg0106a2",
+      "type": "book",
+      "source": "微信读书 · 新书榜",
+      "votes": 58,
+      "category": "期刊杂志-财经"
+    },
+    {
+      "title": "与神为邻",
+      "author": "刘旭",
+      "score": "9.8",
+      "year": "2026",
+      "press": "中国文联出版社",
+      "url": "https://book.douban.com/subject/39010165/",
+      "type": "book",
+      "source": "新书速递"
+    },
+    {
+      "title": "严密监视的列车",
+      "author": "[捷克] 博胡米尔·赫拉巴尔",
+      "score": "",
+      "year": "2026",
+      "press": "广西师范大学出版社",
+      "url": "https://book.douban.com/subject/38608108/",
+      "type": "book",
+      "source": "新书速递 · 小说"
+    },
+    {
+      "title": "灰姑娘谜局（全员恶女暗黑童话）",
+      "author": "塘璜",
+      "score": "74.0%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/6d9329b0813abc3ebg016879",
+      "type": "book",
+      "source": "微信读书 · 新书榜",
+      "votes": 245,
+      "category": "精品小说-悬疑推理"
+    },
+    {
+      "title": "神之山岭",
+      "author": "[日] 梦枕貘 著 [日] 谷口治郎 绘",
+      "score": "",
+      "year": "2026",
+      "press": "湖南美术出版社",
+      "url": "https://book.douban.com/subject/37348589/",
+      "type": "book",
+      "source": "新书速递"
+    }
+  ],
+  "nyt": [],
+  "status": [
+    {
+      "name": "月度热门图书榜",
+      "count": 10,
+      "state": "官方网页"
+    },
+    {
+      "name": "热门图书 · 虚构",
+      "count": 10,
+      "state": "官方接口"
+    },
+    {
+      "name": "热门图书 · 非虚构",
+      "count": 10,
+      "state": "官方接口"
+    },
+    {
+      "name": "新书速递",
+      "count": 10,
+      "state": "官方接口"
+    },
+    {
+      "name": "新书速递 · 小说",
+      "count": 5,
+      "state": "官方接口"
+    },
+    {
+      "name": "微信读书 · 飙升榜",
+      "count": 6,
+      "state": "榜单页内嵌数据"
+    },
+    {
+      "name": "微信读书 · 神作榜",
+      "count": 6,
+      "state": "榜单页内嵌数据"
+    },
+    {
+      "name": "微信读书 · 总榜",
+      "count": 4,
+      "state": "榜单页内嵌数据"
+    },
+    {
+      "name": "微信读书 · 新书榜",
+      "count": 6,
+      "state": "榜单页内嵌数据"
+    },
+    {
+      "name": "NYT 畅销榜",
+      "count": 0,
+      "state": "未配置 key"
+    }
+  ]
+}
