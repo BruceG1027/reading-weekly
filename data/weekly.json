@@ -1,6 +1,6 @@
 {
-  "week": "2026-W49",
-  "generated_at": "2026-11-30 17:59",
+  "week": "2026-W50",
+  "generated_at": "2026-12-07 17:58",
   "counts": {
     "hot": 16,
     "new": 12
@@ -8,18 +8,18 @@
   "used_snapshot": false,
   "picks": {
     "classic": {
-      "title": "百年孤独",
-      "author": "加西亚·马尔克斯",
-      "year": "1967",
+      "title": "魔山",
+      "author": "托马斯·曼",
+      "year": "1924",
       "source": "Le Monde 20 世纪百大",
-      "rank": 33,
-      "url": "https://book.douban.com/subject_search?search_text=%E7%99%BE%E5%B9%B4%E5%AD%A4%E7%8B%AC"
+      "rank": 39,
+      "url": "https://book.douban.com/subject_search?search_text=%E9%AD%94%E5%B1%B1"
     },
     "annual": {
-      "title": "哲学家的最后一课",
-      "author": "朱锐",
-      "source": "深圳读书月 2025 年度十大好书",
-      "url": "https://book.douban.com/subject_search?search_text=%E5%93%B2%E5%AD%A6%E5%AE%B6%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E8%AF%BE"
+      "title": "满世界寻找敦煌",
+      "author": "荣新江",
+      "source": "第二十届文津图书",
+      "url": "https://book.douban.com/subject_search?search_text=%E6%BB%A1%E4%B8%96%E7%95%8C%E5%AF%BB%E6%89%BE%E6%95%A6%E7%85%8C"
     }
   },
   "hot": [
@@ -54,28 +54,28 @@
       "source": "热门图书 · 非虚构"
     },
     {
-      "title": "在生命的尽头相遇",
-      "author": "[美]哈德利·弗拉霍斯",
-      "score": "91.6%",
-      "year": "2025",
+      "title": "农民自杀研究",
+      "author": "刘燕舞",
+      "score": "88.5%",
+      "year": "2026",
       "press": "",
-      "url": "https://weread.qq.com/web/reader/324321e0813aba379g01937f",
+      "url": "https://weread.qq.com/web/reader/cb732e60813abc53cg01325a",
       "type": "book",
       "source": "微信读书 · 飙升榜",
-      "votes": 291,
-      "category": "文学-散文杂著"
+      "votes": 387,
+      "category": "社会文化-社科"
     },
     {
-      "title": "山水（冯至文存）",
-      "author": "冯至",
+      "title": "我的重生日记：生死之外，皆是擦伤",
+      "author": "秋树",
       "score": "90.0%",
-      "year": "2022",
+      "year": "2024",
       "press": "",
-      "url": "https://weread.qq.com/web/reader/d21327f0813ab70d3g018311",
+      "url": "https://weread.qq.com/web/reader/d7432640813ab9560g013cc5",
       "type": "book",
       "source": "微信读书 · 神作榜",
-      "votes": 846,
-      "category": "文学-散文杂著"
+      "votes": 10346,
+      "category": "精品小说-纪实小说"
     },
     {
       "title": "三体全集（全三册）",
@@ -86,16 +86,16 @@
       "url": "https://weread.qq.com/web/reader/ce032b305a9bc1ce0b0dd2a",
       "type": "book",
       "source": "微信读书 · 总榜",
-      "votes": 296187,
+      "votes": 296314,
       "category": "精品小说-科幻小说"
     },
     {
-      "title": "无论如何，潜水",
-      "author": "河美娜",
-      "score": "7.8",
-      "year": "2026-7",
-      "press": "广西师范大学出版社",
-      "url": "https://book.douban.com/subject/38531717/",
+      "title": "空地",
+      "author": "李颖迪",
+      "score": "8.1",
+      "year": "2026-10",
+      "press": "文汇出版社",
+      "url": "https://book.douban.com/subject/38613720/",
       "type": "book",
       "source": "月度热门图书榜"
     },
@@ -120,28 +120,28 @@
       "source": "热门图书 · 非虚构"
     },
     {
-      "title": "我可能错了",
-      "author": "[瑞典]比约恩·纳提科·林德布劳   [瑞典]卡罗琳·班克勒   [瑞典]纳维德·莫迪里",
-      "score": "88.5%",
-      "year": "2024",
-      "press": "",
-      "url": "https://weread.qq.com/web/reader/253321f0813ab96fcg010512",
-      "type": "book",
-      "source": "微信读书 · 飙升榜",
-      "votes": 2813,
-      "category": "个人成长-人生哲学"
-    },
-    {
-      "title": "商会风云（1—5卷）",
-      "author": "寒川子",
-      "score": "90.0%",
+      "title": "代价（阿瑟·米勒作品系列）",
+      "author": "阿瑟·米勒",
+      "score": "91.4%",
       "year": "2021",
       "press": "",
-      "url": "https://weread.qq.com/web/reader/5e032f10725bf96c5e07edc",
+      "url": "https://weread.qq.com/web/reader/31a329f0723d447031ae2bf",
+      "type": "book",
+      "source": "微信读书 · 飙升榜",
+      "votes": 455,
+      "category": "文学-戏剧文学"
+    },
+    {
+      "title": "我在西南联大的日子",
+      "author": "汪曾祺",
+      "score": "90.0%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/75732a50813ab7be6g0121ac",
       "type": "book",
       "source": "微信读书 · 神作榜",
-      "votes": 1179,
-      "category": "历史-历史小说"
+      "votes": 2977,
+      "category": "文学-散文杂著"
     },
     {
       "title": "长安的荔枝（同名影视原著）",
@@ -152,16 +152,16 @@
       "url": "https://weread.qq.com/web/reader/cc932860813ab67c2g014597",
       "type": "book",
       "source": "微信读书 · 总榜",
-      "votes": 261638,
+      "votes": 261682,
       "category": "历史-历史小说"
     },
     {
-      "title": "恐惧",
-      "author": "[奥地利] 斯蒂芬·茨威格",
-      "score": "8.7",
-      "year": "2026-8",
-      "press": "江苏凤凰文艺出版社",
-      "url": "https://book.douban.com/subject/38510363/",
+      "title": "万王之王：伊朗1979",
+      "author": "[波] 雷沙德·卡普希钦斯基",
+      "score": "9.1",
+      "year": "2026-11",
+      "press": "民主与建设出版社",
+      "url": "https://book.douban.com/subject/38574975/",
       "type": "book",
       "source": "月度热门图书榜"
     },
@@ -186,36 +186,36 @@
       "source": "热门图书 · 非虚构"
     },
     {
-      "title": "天地九重",
-      "author": "杨利伟",
-      "score": "93.0%",
-      "year": "2023",
+      "title": "走夜路请放声歌唱",
+      "author": "李娟",
+      "score": "78.3%",
+      "year": "2026",
       "press": "",
-      "url": "https://weread.qq.com/web/reader/78e320e0813ab846bg014d34",
+      "url": "https://weread.qq.com/web/reader/57a32a205c75ec57a476e6b",
       "type": "book",
       "source": "微信读书 · 飙升榜",
-      "votes": 2448,
-      "category": "科学技术-工业技术"
+      "votes": 4690,
+      "category": "文学-纪实文学"
     }
   ],
   "new": [
     {
-      "title": "工作日",
-      "author": "[美] 乔伊斯·卡罗尔·欧茨",
-      "score": "9.0",
+      "title": "中等偏上的脸",
+      "author": "洗奶娃",
+      "score": "7.9",
       "year": "2026",
-      "press": "北京联合出版公司",
-      "url": "https://book.douban.com/subject/37938904/",
+      "press": "上海人民出版社",
+      "url": "https://book.douban.com/subject/38936012/",
       "type": "book",
       "source": "新书速递"
     },
     {
-      "title": "真探格尼系列1：读⼼谜咒",
-      "author": "[美] 约翰·弗登",
-      "score": "8.2",
+      "title": "堂吉诃德",
+      "author": "[西] 塞万提斯",
+      "score": "",
       "year": "2026",
-      "press": "北京联合出版公司",
-      "url": "https://book.douban.com/subject/37648915/",
+      "press": "云南人民出版社",
+      "url": "https://book.douban.com/subject/38990624/",
       "type": "book",
       "source": "新书速递 · 小说"
     },
@@ -228,104 +228,104 @@
       "url": "https://weread.qq.com/web/reader/dc032330813abc48dg0134a9",
       "type": "book",
       "source": "微信读书 · 新书榜",
-      "votes": 908,
+      "votes": 1421,
       "category": "文学-纪实文学"
     },
     {
-      "title": "洛夫戴先生的小出游",
-      "author": "[英] 伊夫林·沃",
-      "score": "8.3",
+      "title": "身体与命运",
+      "author": "王兴",
+      "score": "8.5",
       "year": "2026",
-      "press": "海峡文艺出版社",
-      "url": "https://book.douban.com/subject/38567087/",
+      "press": "复旦大学出版社",
+      "url": "https://book.douban.com/subject/38991222/",
       "type": "book",
       "source": "新书速递"
     },
     {
-      "title": "镜中镜",
-      "author": "[德] 米切尔·恩德",
-      "score": "8.3",
+      "title": "楚弓计划",
+      "author": "马伯庸",
+      "score": "7.9",
       "year": "2026",
-      "press": "北京联合出版公司",
-      "url": "https://book.douban.com/subject/38451627/",
+      "press": "上海文艺出版社",
+      "url": "https://book.douban.com/subject/37308184/",
       "type": "book",
       "source": "新书速递 · 小说"
     },
     {
       "title": "世界是用来玩的（微信读书特别版）",
       "author": "猴面包的树",
-      "score": "89.6%",
+      "score": "88.1%",
       "year": "2026",
       "press": "",
       "url": "https://weread.qq.com/web/reader/bef32660813abc477g0193a6",
       "type": "book",
       "source": "微信读书 · 新书榜",
-      "votes": 98,
+      "votes": 227,
       "category": "文学-纪实文学"
     },
     {
-      "title": "我来自己说",
-      "author": "伍丹",
-      "score": "8.7",
+      "title": "教汉语",
+      "author": "张家梅",
+      "score": "8.9",
       "year": "2026",
-      "press": "北京燕山出版社",
-      "url": "https://book.douban.com/subject/39005512/",
+      "press": "中国友谊出版公司",
+      "url": "https://book.douban.com/subject/38574468/",
       "type": "book",
       "source": "新书速递"
     },
     {
-      "title": "巴贝特的盛宴",
-      "author": "[丹]凯伦·布里克森",
-      "score": "8.0",
+      "title": "数种知觉",
+      "author": "[英] 安吉拉·卡特",
+      "score": "8.1",
       "year": "2026",
-      "press": "海峡文艺出版社",
-      "url": "https://book.douban.com/subject/38612695/",
+      "press": "北京联合出版公司",
+      "url": "https://book.douban.com/subject/38561741/",
       "type": "book",
       "source": "新书速递 · 小说"
     },
     {
-      "title": "财经（2026年第24期）",
-      "author": "财经",
-      "score": "77.8%",
+      "title": "不理想的妻子（唐嫣、俞飞鸿、古力娜扎主演《此刻的生活》影视原著）",
+      "author": "王欣",
+      "score": "79.0%",
       "year": "2026",
       "press": "",
-      "url": "https://weread.qq.com/web/reader/de5327c0813abc4bdg019f74",
+      "url": "https://weread.qq.com/web/reader/b3032cc0813abc53eg0103a8",
       "type": "book",
       "source": "微信读书 · 新书榜",
-      "votes": 80,
-      "category": "期刊杂志-财经"
+      "votes": 137,
+      "category": "精品小说-女性小说"
     },
     {
-      "title": "壶中野史",
-      "author": "丁芳林",
+      "title": "你的来信是我的历险",
+      "author": "[英] 弗吉尼亚·伍尔夫 [英] 利顿·斯特雷奇",
       "score": "",
       "year": "2026",
-      "press": "湖南文艺出版社",
-      "url": "https://book.douban.com/subject/38907949/",
+      "press": "上海译文出版社",
+      "url": "https://book.douban.com/subject/38672019/",
       "type": "book",
       "source": "新书速递"
     },
     {
-      "title": "致流浪的母亲：新疆实在太好了",
-      "author": "李娟",
-      "score": "90.4%",
-      "year": "2026",
-      "press": "",
-      "url": "https://weread.qq.com/web/reader/249328c0813abc48cg014adb",
-      "type": "book",
-      "source": "微信读书 · 新书榜",
-      "votes": 414,
-      "category": "文学-散文杂著"
-    },
-    {
-      "title": "堂吉诃德",
-      "author": "[西] 塞万提斯",
+      "title": "约翰·契弗日记",
+      "author": "[美] 约翰·契弗",
       "score": "",
       "year": "2026",
-      "press": "云南人民出版社",
-      "url": "https://book.douban.com/subject/38990624/",
+      "press": "译林出版社",
+      "url": "https://book.douban.com/subject/38480545/",
       "type": "book",
-      "source": "新书速递"
+      "source": "新书速递 · 小说"
+    },
+    {
+      "title": "农民自杀研究",
+      "author": "刘燕舞",
+      "score": "88.5%",
+      "year": "2026",
+      "press": "",
+      "url": "https://weread.qq.com/web/reader/cb732e60813abc53cg01325a",
+      "type": "book",
+      "source": "微信读书 · 新书榜",
+      "votes": 387,
+      "category": "社会文化-社科"
     }
   ],
   "nyt": [],
@@ -415,7 +415,12 @@
     }
   ],
   "due": [
-    "深圳读书月 年度十大好书"
+    "豆瓣年度读书榜单",
+    "中华读书报 年度十大好书 / 百佳",
+    "新京报书评周刊 年度阅读推荐",
+    "亚洲周刊 中文十大好书",
+    "Goodreads Choice Awards",
+    "NYT 100 Notable Books / 10 Best Books"
   ],
   "status": [
     {
